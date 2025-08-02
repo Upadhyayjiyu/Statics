@@ -1,0 +1,90 @@
+/* Reset & Body */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #f0f4f8, #d9e4f5);
+  color: #333;
+}
+
+/* Hero */
+.hero {
+  height: 250px;
+  background-image: url('https://images.unsplash.com/photo-1612837017391-d73fce5b7cb9');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-overlay {
+  background-color: rgba(0, 0, 0, 0.4);
+  text-align: center;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+}
+.title {
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.subtitle {
+  color: #ddd;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+/* Cards Grid */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+.stat-card {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: transform 0.2s;
+}
+.stat-card:hover {
+  transform: scale(1.03);
+}
+.stat-card img {
+  width: 50px;
+  height: 50px;
+}
+.stat-card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.stat-card p {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Chart Section */
+.chart-section {
+  max-width: 1000px;
+  margin: 2rem auto 4rem;
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+}
+.chart-section h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
